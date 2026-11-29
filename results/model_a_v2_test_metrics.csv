@@ -1,0 +1,2 @@
+model,f1,precision,recall,false_negative_rate,false_positive_rate
+"Model A v2 - Single-Frame, Frozen Backbone",0.7044334975369458,0.7114427860696517,0.697560975609756,0.3024390243902439,0.11328125

@@ -1,0 +1,12 @@
+category,subgroup,n,n_pos,model_a_acc,model_b_acc,model_a_f1,model_b_f1,model_a_pos_rate,model_b_pos_rate
+crossing_attr,true not-crossing (0),378,0,0.955,0.9101,,,0.045,0.0899
+crossing_attr,crossing-irrelevant (-1),134,0,0.9478,0.9104,,,0.0522,0.0896
+crossing_attr,crossing (1),205,205,0.7366,0.7902,,,0.7366,0.7902
+occlusion,none (0),514,154,0.9144,0.9047,0.8472,0.8424,0.2607,0.3054
+occlusion,partial (1),95,17,0.9158,0.8842,0.7333,0.7027,0.1368,0.2105
+occlusion,full (2),108,34,0.7593,0.7315,0.5806,0.5538,0.2593,0.287
+track_len,short (<60 frames),47,18,0.9149,0.8085,0.8889,0.7568,0.383,0.4043
+track_len,full (>=60 frames),670,187,0.8896,0.8806,0.7849,0.7872,0.2343,0.2821
+bbox_height,far/small (<200 px),259,125,0.8456,0.8571,0.84,0.8538,0.4826,0.4942
+bbox_height,medium (200-320 px),226,41,0.9336,0.8673,0.7761,0.6512,0.115,0.1991
+bbox_height,near/large (>320 px),232,39,0.9009,0.9052,0.6349,0.7027,0.1034,0.1509

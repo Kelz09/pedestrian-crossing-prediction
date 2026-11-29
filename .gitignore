@@ -1,0 +1,19 @@
+# Large datasets, cached databases, and binary model weights (stored on Google Drive)
+*.h5
+*.hdf5
+*.pkl
+*.pt
+*.pth
+*.npz
+data/
+checkpoints/
+PIE_dataset/
+
+# OS / editor / temporary artifacts
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
+.ipynb_checkpoints/
+.vscode/
+.idea/

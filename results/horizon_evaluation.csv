@@ -1,0 +1,21 @@
+subset,model,slot,nominal_horizon,exact_offset_s,n_samples,f1,precision,recall,false_negative_rate,false_positive_rate
+all_717,Model A (single-frame),0,-2.0 s,-1.967,717,0.3665,0.2602,0.6195,0.3805,0.7051
+all_717,Model B v3 (causal prefix),0,-2.0 s,-1.967,717,0.3952,0.2721,0.722,0.278,0.7734
+full_2s_670,Model A (single-frame),0,-2.0 s,-1.967,670,0.3513,0.2468,0.6096,0.3904,0.7205
+full_2s_670,Model B v3 (causal prefix),0,-2.0 s,-1.967,670,0.3805,0.2598,0.7112,0.2888,0.7847
+all_717,Model A (single-frame),4,-1.5 s,-1.467,717,0.4363,0.3184,0.6927,0.3073,0.5938
+all_717,Model B v3 (causal prefix),4,-1.5 s,-1.467,717,0.4459,0.303,0.8439,0.1561,0.7773
+full_2s_670,Model A (single-frame),4,-1.5 s,-1.467,670,0.4217,0.3048,0.6845,0.3155,0.6046
+full_2s_670,Model B v3 (causal prefix),4,-1.5 s,-1.467,670,0.4327,0.2921,0.8342,0.1658,0.7826
+all_717,Model A (single-frame),8,-1.0 s,-0.933,717,0.5101,0.3902,0.7366,0.2634,0.4609
+all_717,Model B v3 (causal prefix),8,-1.0 s,-0.933,717,0.5361,0.3995,0.8146,0.1854,0.4902
+full_2s_670,Model A (single-frame),8,-1.0 s,-0.933,670,0.4945,0.3747,0.7273,0.2727,0.47
+full_2s_670,Model B v3 (causal prefix),8,-1.0 s,-0.933,670,0.5174,0.383,0.7968,0.2032,0.4969
+all_717,Model A (single-frame),11,-0.5 s,-0.533,717,0.5848,0.487,0.7317,0.2683,0.3086
+all_717,Model B v3 (causal prefix),11,-0.5 s,-0.533,717,0.5864,0.4565,0.8195,0.1805,0.3906
+full_2s_670,Model A (single-frame),11,-0.5 s,-0.533,670,0.5702,0.469,0.7273,0.2727,0.3188
+full_2s_670,Model B v3 (causal prefix),11,-0.5 s,-0.533,670,0.5725,0.4451,0.8021,0.1979,0.3872
+all_717,Model A (single-frame),15,0.0 s,0.0,717,0.7947,0.8629,0.7366,0.2634,0.0469
+all_717,Model B v3 (causal prefix),15,0.0 s,0.0,717,0.7845,0.7788,0.7902,0.2098,0.0898
+full_2s_670,Model A (single-frame),15,0.0 s,0.0,670,0.7849,0.8599,0.7219,0.2781,0.0455
+full_2s_670,Model B v3 (causal prefix),15,0.0 s,0.0,670,0.7872,0.7831,0.7914,0.2086,0.0849
